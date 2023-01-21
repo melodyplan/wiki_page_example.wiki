@@ -9,9 +9,8 @@ _Read Time: 5-8 minutes_
 4. [Test your Mic](#test-your-mic)
 5. [Enable/Disable Voice Input Modes (Voice Activity and Push to Talk)](#enabledisable-voice-input-modes-voice-activity-and-push-to-talk) 
 
-    a. [Enable Voice Activity](#enable-voice-activity)
-
-    b. [Enable Push to Talk](#enable-push-to-talk)
+   * [Enable Voice Activity](#enable-voice-activity)
+   * [Enable Push to Talk](#enable-push-to-talk)
 
 6. [Join a Voice Channel](#join-a-voice-channel)
 7. [Additional Quick Toggles](#additional-quick-toggles)
