@@ -4,7 +4,7 @@ _Read Time: 5-8 minutes_
 
 # Table of Contents
 1. [What is Discord?](#what-is-discord)
-2. [What is Discord Voice Chat:?](#what-is-discord-voice-chat)
+2. [What is Discord Voice Chat?](#what-is-discord-voice-chat)
 3. [Select your Input/Output Device (Mic and Speakers)](#select-your-inputoutput-device-mic-and-speakers)
 4. [Test your Mic](#test-your-mic)
 5. [Enable/Disable Voice Input Modes (Voice Activity and Push to Talk)](#enabledisable-voice-input-modes-voice-activity-and-push-to-talk) 
@@ -78,16 +78,16 @@ After you speak, your voice will be played back to you through your selected out
 ![Figure 9. Screenshot of Push to Talk section under Input Mode.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/enable%20push%20to%20talk.png)
 
 4. Hover over the **keyboard icon** under Shortcut. Click **Edit Keybind**. Press a key on your keyboard to bind it as your push to talk button, also known as a keybinding, or shortcut. This is the button you hold down to activate your mic while speaking.
-###### Figure 10. Gif of a user setting the ALT key as their keybinding or shortcut for Push to Talk.
+###### Figure 10. Setting the ALT key as a keybinding or shortcut for Push to Talk.
 ![Figure 10. Gif of a user setting a keybind.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/shortcut%20keybinding%20creation.gif)
 
 5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
-###### Figure 11. Push to Talk Release Delay.
+###### Figure 11. Push to Talk Release Delay
 ![Figure 11. Screenshot of the Push to Talk Release Delay bar.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/push%20to%20talk%20release%20delay.png)
 
 ## Join a Voice Channel
 To join a voice channel you must be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-server-). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
-###### Figure 12. Voice channels, as indicated by a speaker icon. Notice the lock on the #Streamer-Room speaker icon. This means you do not have permission to enter that channel.
+###### Figure 12. Voice channels, as indicated by a speaker icon. Notice the lock on the #Streaming Room speaker icon. This means you do not have permission to enter that channel.
 ![Figure 12. Screenshot of various voice channels, indicated by speaker icons.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/voice%20channels.png)
 
 1. Click a channel with a speaker icon.
