@@ -5,9 +5,9 @@ _Read Time: 5-8 minutes_
 # Table of Contents
 1. [What is Discord?](#what-is-discord)
 2. [What is Discord Voice Chat?](#what-is-discord-voice-chat)
-3. [Select your Input/Output Device (Mic and Speakers)](#select-your-inputoutput-device-mic-and-speakers)
-4. [Test your Mic](#test-your-mic)
-5. [Enable/Disable Voice Input Modes (Voice Activity and Push to Talk)](#enabledisable-voice-input-modes-voice-activity-and-push-to-talk) 
+3. [How to Set Up Your Mic and Speakers](#how-to-set-up-your-mic-and-speakers)
+4. [Test Your Mic](#test-your-mic)
+5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#choose-how-your-mic-picks-up-your-voice-voice-activity-or-push-to-talk) 
 
    * [Enable Voice Activity](#enable-voice-activity)
    * [Enable Push to Talk](#enable-push-to-talk)
@@ -22,9 +22,11 @@ Discord is a popular topic-based chat platform where you can share, collaborate,
 ![Figure 1. Screenshot of a Discord chat in the Beginners topic of a Discord server.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/intro.png)
 
 ## What is Discord Voice Chat?
-Voice chat allows users to talk and hear each others' voices. Voice chat is available in voice channels and in voice calls.
+Voice chat allows users to talk and hear each others' voices. Instead of communicating via typing, voice chat helps free your hands while you game, work, or just hang out with friends online. Voice chat is available in voice channels and in voice calls. 
 
-## Select your Input/Output Device (Mic and Speakers)
+After reading this document you will know how to: set up your mic and speakers, test your mic to ensure it's working at the right volume, enable whether your mic activates automatically while you speak or through a press of a button, and most importantly, join a voice channel to speak with your friends.
+
+## How to Set Up Your Mic and Speakers
 1. Navigate to **User Settings**.
 ###### Figure 2. User Settings
 ![Figure 2. Screenshot of how to navigate to user settings from the bottom left-hand corner of the app.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/navigate%20to%20user%20settings.png)
@@ -38,7 +40,7 @@ Voice chat allows users to talk and hear each others' voices. Voice chat is avai
 ###### Figure 4. Input/Output Device Settings
 ![Figure 4. Screenshot of Input and Output Device Settings](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/adjust%20input%20output%20as%20necessary.png)
 
-## Test your Mic
+## Test Your Mic
 While not required to join voice chat, if you intend to talk in voice mic testing is recommended.
 1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
 2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
@@ -52,8 +54,10 @@ After you speak, your voice will be played back to you through your selected out
 ###### Figure 6. Input/Output volume bars.
 ![Figure 6. Screenshot of the input and output volume bars, which can be adjusted for volume.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/adjust%20input%20output%20as%20necessary.png)
 
-## Enable/Disable Voice Input Modes (Voice Activity and Push to Talk)
-| Input Type | Description |
+## Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
+Choose between your mic activating automatically while you speak or activating through a press of a button.
+
+| Pick Up/Activation Method | Description |
  --- | ---
 | Voice Activity | Activates mic automatically when user speaks. |
 | Push to Talk (PPT) | Activates mic on press of a key or shortcut, similar to a walkie-talkie.  |
