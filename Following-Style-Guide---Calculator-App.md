@@ -1,3 +1,4 @@
+_Read time: 2-3 minutes_
 > Exercise: **Using one of JPDocu School of Technical Writing [style guides](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/Sample%20Style%20Guide.pdf)**, explain to your grandmother how to calculate the money she has to pay to order one cup of coffee for  and a sandwich for $2.
 
 # What is the Calculator App?
