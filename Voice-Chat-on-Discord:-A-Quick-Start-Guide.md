@@ -71,8 +71,8 @@ Choose between your mic activating automatically while you speak or activating t
 
 4. Ensure your mic is turned on.
 5. Speak into your mic to test input sensitivity (mic sensitivity).
-###### Figure 8. Mic testing. As you speak, the bar raises or lowers with your voice volume.
-![Figure 8. Gif of a mic being tested in input sensitivity. As the user speaks, the colored bar rises with their volume.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/mic%20test.gif)
+###### Figure 8. Mic testing input sensitivity.
+![Figure 8. Gif of a mic being tested in input sensitivity. As the user speaks, the green bar rises with their volume.](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/input%20sensitivity%20test.gif)
 
 ### Enable Push to Talk
 1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
