@@ -11,7 +11,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 6. [Flowchart: Review Process](https://github.com/melodyplan/wiki_page_example/wiki/Flowchart:-Review-Process)
 7. [Video Script: Product Procedure Training](https://github.com/melodyplan/wiki_page_example/wiki/Video-Script:-Product-Procedure-Training)
 8. [Information Architecture Diagram: Site Map](https://github.com/melodyplan/wiki_page_example/wiki/Information-Architecture-Diagram:-Site-Map) 
-8. [Troubleshooting Doc Example](https://github.com/melodyplan/wiki_page_example/wiki/Troubleshooting-Doc-Example_
+8. [Troubleshooting Doc Example](https://github.com/melodyplan/wiki_page_example/wiki/Troubleshooting-Doc-Example)
 10. [Video Chat on Discord: A Quick Start Guide](https://github.com/melodyplan/wiki_page_example/wiki/Voice-Chat-on-Discord:-A-Quick-Start-Guide)*
 
 **As of January 27, 2023, #9 sample is featured as an example in Udemy’s “Technical Writing: How to Write Software Documentation” course (see: Section 3 - Writing Software Documentation Using Markdown in GitHub Wiki)!**
