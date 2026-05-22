@@ -13,8 +13,9 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 8. [Information Architecture Diagram: Site Map](https://github.com/melodyplan/wiki_page_example/wiki/Information-Architecture-Diagram:-Site-Map) 
 8. [Troubleshooting Doc Example](https://github.com/melodyplan/wiki_page_example/wiki/Troubleshooting-Doc-Example)
 10. [Video Chat on Discord: A Quick Start Guide](https://github.com/melodyplan/wiki_page_example/wiki/Voice-Chat-on-Discord:-A-Quick-Start-Guide)*
+11. [Technical Editing Example: D&D](https://github.com/melodyplan/wiki_page_example/wiki/Technical-Editing-Example:-D&D)
 
-**As of January 27, 2023, #9 sample is featured as an example in Udemy’s “Technical Writing: How to Write Software Documentation” course (see: Section 3 - Writing Software Documentation Using Markdown in GitHub Wiki)!**
+**As of January 27, 2023, #10 sample is featured as an example in Udemy’s “Technical Writing: How to Write Software Documentation” course (see: Section 3 - Writing Software Documentation Using Markdown in GitHub Wiki)!**
 ![Screenshot of my work being featured on a Udemy course!](https://raw.githubusercontent.com/melodyplan/wiki_page_example/main/example%20work.png)
 
 If you look beyond this repository you'll find some of my coding work I used to do. Might I recommend you check out my pride and joy, [Astronomy Picture of the Day Calendar](https://github.com/melodyplan/APODsearch)? Thanks for your time!
